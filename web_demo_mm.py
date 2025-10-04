@@ -149,6 +149,8 @@ def _is_video_file(filename):
 
 def _gc():
     import gc
+import utils.transport
+import utils.session
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
